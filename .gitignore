@@ -1,0 +1,7 @@
+node_modules/
+.env
+subs/_temp_audio/
+subs/*.mp3
+output/
+*.mp3
+!demo_*.mp3

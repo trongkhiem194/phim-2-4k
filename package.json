@@ -1,0 +1,27 @@
+{
+  "name": "phim-2-4k",
+  "version": "1.0.0",
+  "description": "Auto Thuyết Minh Pipeline - Tìm sub, dịch VN, TTS voiceover, ghép video",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "find": "node sub_finder.js",
+    "translate": "node sub_translator.js",
+    "voiceover": "node sub_voiceover.js",
+    "merge": "node sub_merge.js",
+    "pipeline": "node sub_tool.js",
+    "upload": "node uploader.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.0",
+    "dotenv": "^17.4.2",
+    "input": "^1.0.1",
+    "node-fetch": "^2.7.0",
+    "subtitle": "^4.2.1",
+    "telegram": "^2.26.22"
+  }
+}
